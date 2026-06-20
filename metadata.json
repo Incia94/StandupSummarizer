@@ -1,0 +1,6 @@
+{
+  "name": "Engineering Standup Summarizer",
+  "description": "Analyze Slack threads, channel discussions, and standup updates to generate a daily manager-focused engineering summary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
